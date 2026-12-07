@@ -8,7 +8,6 @@
 
 I'm **Maurice Kabubu**, from Kenya 🇰🇪. I'm a Computer Science student, and I love turning technology into income.
 
-- 🚀 **Building now:** [FoodiePlug](https://github.com/mauricekabubu/FoodiePlug), a Kenyan meal planning and pantry management app
 - 🌍 **Goal:** _Add your goal here_
 - 🤝 **Open to:** internships and freelance work
 - 💬 Any questions? Feel free to reach out!
@@ -18,8 +17,8 @@ I'm **Maurice Kabubu**, from Kenya 🇰🇪. I'm a Computer Science student, and
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="assets/radar.png" alt="Language Radar" width="440"/></td>
-    <td align="center"><img src="assets/top-langs.webp" alt="Top languages" width="440"/></td>
+    <td align="center"><img src="assets/prop.png" alt="Language Radar" width="440"/></td>
+    <td align="center"><img src="assets/langs.webp" alt="Top languages" width="440"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><img src="assets/stats.svg" alt="GitHub stats" width="880"/></td>
