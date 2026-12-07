@@ -3,7 +3,7 @@ name: Update profile stats
 on:
   push:
     paths-ignore:
-      - assets/radar.svg
+      - assets/radar.png
       -  assets/top-langs.webp
       - assets/stats.svg
   schedule:
@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/radar.svg  assets/top-langs.webp assets/stats.svg
+          git add assets/radar.png  assets/top-langs.webp assets/stats.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: update profile stats"
             git push
