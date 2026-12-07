@@ -1,0 +1,42 @@
+name: Update profile stats
+
+on:
+  push:
+    paths-ignore:
+      - assets/radar.svg
+      - assets/top-langs.svg
+      - assets/stats.svg
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate stats
+        run: node scripts/generate.js
+        env:
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/radar.svg assets/top-langs.svg assets/stats.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update profile stats"
+            git push
+          fi
