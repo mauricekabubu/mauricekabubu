@@ -6,10 +6,10 @@
 
 <h2 align="center">About Me</h2>
 
-I'm **Maurice Kabubu**, from Kenya 🇰🇪. I'm a Computer Science student, and I love turning technology into real products.
+I'm **Maurice Kabubu**, from Kenya 🇰🇪. I'm a Computer Science student, and I love turning technology into income.
 
 - 🚀 **Building now:** [FoodiePlug](https://github.com/mauricekabubu/FoodiePlug), a Kenyan meal planning and pantry management app
-- 🌍 **Goal:** <!-- TODO: add your goal --> _add your goal here_
+- 🌍 **Goal:** _Add your goal here_
 - 🤝 **Open to:** internships and freelance work
 - 💬 Any questions? Feel free to reach out!
 
@@ -137,11 +137,10 @@ A job scraping tool that collects listings in one place.
 
 <div align="center">
 
-<a href="https://github.com/mauricekabubu"><img src="https://img.shields.io/badge/GITHUB-0f8b8d?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="mailto:mauricekabubu2006@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0f8b8d?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/maurice-kabubu-763584389"><img src="https://img.shields.io/badge/LINKEDIN-0f8b8d?style=flat-square&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.tiktok.com/@mauricecode7"><img src="https://img.shields.io/badge/TIKTOK-0f8b8d?style=flat-square&logo=tiktok&logoColor=white"/></a>
 <a href="https://www.facebook.com/profile.php?id=61585573790096"><img src="https://img.shields.io/badge/FACEBOOK-0f8b8d?style=flat-square&logo=facebook&logoColor=white"/></a>
-<!-- Add when ready: LinkedIn, WhatsApp, Discord -->
 
 </div>
 
@@ -154,3 +153,9 @@ A job scraping tool that collects listings in one place.
 
   <sub><i>Code is more than syntax. It's a tool for solving problems, building opportunities, and creating impact.</i></sub>
 </div>
+
+<details>
+  <summary>Maintaining this profile</summary>
+
+  Replace `assets/banner-bg.jpg` and `assets/footer.jpg` to customize the artwork. Rebuild the embedded banner with `node assets/build-banner.js`. The SVG charts refresh with `node scripts/generate.js`; set `GH_USERNAME` (or `GITHUB_REPOSITORY_OWNER`) and optionally `GH_TOKEN` (or `GITHUB_TOKEN`) when running locally. The workflow runs daily and on push using the built-in `GITHUB_TOKEN`; an optional `PROFILE_TOKEN` repository secret can be used instead.
+</details>
