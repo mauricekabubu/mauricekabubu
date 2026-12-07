@@ -244,8 +244,8 @@ async function main() {
 
   await fs.mkdir(ASSETS, { recursive: true });
   await Promise.all([
-    fs.writeFile(path.join(ASSETS, 'radar.svg'), renderRadar(languageTotals), 'utf8'),
-    fs.writeFile(path.join(ASSETS, 'top-langs.svg'), renderTopLanguages(languageTotals, updated), 'utf8'),
+    fs.writeFile(path.join(ASSETS, 'radar.png'), renderRadar(languageTotals), 'utf8'),
+    fs.writeFile(path.join(ASSETS, 'top-langs.webp'), renderTopLanguages(languageTotals, updated), 'utf8'),
     fs.writeFile(path.join(ASSETS, 'stats.svg'), renderStats(stats), 'utf8')
   ]);
   console.log(`Updated profile stats for ${USERNAME} on ${updated}.`);
