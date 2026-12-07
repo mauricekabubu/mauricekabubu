@@ -19,7 +19,7 @@ I'm **Maurice Kabubu**, from Kenya 🇰🇪. I'm a Computer Science student, and
 <table>
   <tr>
     <td align="center"><img src="assets/radar.png" alt="Language Radar" width="440"/></td>
-    <td align="center"><img src=" assets/top-langs.webp" alt="Top languages" width="440"/></td>
+    <td align="center"><img src="assets/top-langs.webp" alt="Top languages" width="440"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><img src="assets/stats.svg" alt="GitHub stats" width="880"/></td>
