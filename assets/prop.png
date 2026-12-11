@@ -9,10 +9,10 @@
 <line x1="220" y1="204" x2="324.0" y2="204.0" stroke="#1f2a37"/>
 <line x1="220" y1="204" x2="220.0" y2="308.0" stroke="#1f2a37"/>
 <line x1="220" y1="204" x2="116.0" y2="204.0" stroke="#1f2a37"/>
-<polygon points="220.0,100.0 243.5,204.0 220.0,272.2 163.3,204.0" fill="#1de9b6" fill-opacity="0.25" stroke="#1de9b6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="220.0,100.0 243.5,204.0 220.0,272.8 163.3,204.0" fill="#1de9b6" fill-opacity="0.25" stroke="#1de9b6" stroke-width="2" stroke-linejoin="round"/>
 <circle cx="220.0" cy="100.0" r="4.5" fill="#1de9b6"/>
 <circle cx="243.5" cy="204.0" r="4.5" fill="#1de9b6"/>
-<circle cx="220.0" cy="272.2" r="4.5" fill="#1de9b6"/>
+<circle cx="220.0" cy="272.8" r="4.5" fill="#1de9b6"/>
 <circle cx="163.3" cy="204.0" r="4.5" fill="#1de9b6"/>
 <text x="220" y="78" text-anchor="middle" font-size="13" fill="#e6edf3">HTML</text>
 <text x="342" y="208" text-anchor="start" font-size="13" fill="#e6edf3">TypeScript</text>
