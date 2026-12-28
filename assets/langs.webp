@@ -3,8 +3,8 @@
 <text x="220" y="40" text-anchor="middle" font-size="18" font-weight="700" fill="#1de9b6">Top languages</text>
 <clipPath id="bar"><rect x="28" y="68" width="384" height="12" rx="6"/></clipPath>
 <g clip-path="url(#bar)"><rect x="28.0" y="68" width="150.0" height="12" fill="#e34c26"/>
-<rect x="178.0" y="68" width="78.2" height="12" fill="#8b949e"/>
-<rect x="256.2" y="68" width="68.7" height="12" fill="#3572A5"/>
+<rect x="178.0" y="68" width="78.1" height="12" fill="#8b949e"/>
+<rect x="256.1" y="68" width="68.7" height="12" fill="#3572A5"/>
 <rect x="324.8" y="68" width="44.7" height="12" fill="#ec4899"/>
 <rect x="369.5" y="68" width="27.6" height="12" fill="#8b949e"/>
 <rect x="397.1" y="68" width="14.6" height="12" fill="#a855f7"/>
@@ -32,5 +32,5 @@
 <rect x="28" y="314" width="384" height="5" rx="2.5" fill="#1b2330"/>
 <rect x="28" y="314" width="44.7" height="5" rx="2.5" fill="#ec4899"/>
 
-<text x="220" y="378" text-anchor="middle" font-size="11" fill="#8b949e">updated on 2026-12-27</text>
+<text x="220" y="378" text-anchor="middle" font-size="11" fill="#8b949e">updated on 2026-12-28</text>
 </svg>
